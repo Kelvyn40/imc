@@ -18,7 +18,7 @@ const Resultado = ({resultado}) => {
   return (
     <section className="w-full max-w-xl mx-auto my-6 px-4">
           <div className="overflow-hidden rouded-xl shadow-xl border bg-blue-300">
-        <table className="w-full text-left text-sm text-gray-700">
+        <table className="w-full text-left text-sm text-gray-600">
             <thead className="bg-purple-400 text-white uppercase text-xs font-semibold">
                 <tr>
                     <th className="py-3 px-6">Classificação</th>
